@@ -1,0 +1,8 @@
+Video URL:
+https://bricksmister6.github.io/player/?list=https://raw.githubusercontent.com/bricksmister6/1adcc23821eb8d01/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://bricksmister6.github.io/player/?list=https://raw.githubusercontent.com/bricksmister6/1adcc23821eb8d01/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (SDH): https://user-images.lasyhost.tech/subtitles/7328c3ab9670b96d0e3016e07d0b143e.srt
